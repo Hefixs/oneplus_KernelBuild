@@ -718,7 +718,7 @@ jobs:
           if [[ -z "$KSU_CUSTOM_TAG" ]]; then
             VERSION_FULL="v$KSU_VERSION_TAG-$USE_HASH@$KSU_BUILTIN_BRANCH"
           else
-            VERSION_FULL="$KSU_CUSTOM_TAG"
+            VERSION_FULL="$KSU_CUSTOM_TAG哈希:$USE_HASH"
           fi
 
           ESC_VERSION_FULL=$(printf '%s' "$VERSION_FULL" | sed 's/[&|\\/]/\\&/g')
